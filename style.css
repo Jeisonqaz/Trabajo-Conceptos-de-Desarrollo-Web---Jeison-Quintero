@@ -1,0 +1,435 @@
+body{
+    background: linear-gradient(135deg, #ff9a8b, #ff6a88);
+    font-family: sans-serif;
+    margin: 0;
+}
+
+header{
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo .nombre_tienda {
+    color: white;
+    text-shadow: 0 0 10px rgba(255,255,255,0.4);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img{
+    height: 50px;
+}
+
+nav{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #1f2240;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+
+.Menu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.Menu li{
+    position: relative;
+    display: inline-block;
+
+}
+
+.Menu li:hover ul{
+    display: block;
+}
+
+.Menu ul{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0%;
+    background-color: #1f2240;
+    min-width: 180px;
+    border-radius:  8px;
+
+}
+
+.Menu ul li{
+    display: block;
+}
+
+.Menu ul li a {
+    display: block;
+    padding: 10px;
+    text-decoration:  none;
+    color: white;
+}
+
+
+.Menu ul li a:hover{
+    background-color: #ff7a00;
+    color: white;
+}
+
+.Menu li a{
+    color: white;
+    display: block;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.Menu li a:hover{
+    color: #ff7a00;
+    text-shadow: 0 0 8px rgba(255,122,0,0.6);
+}
+
+#Articulo_1{
+    display: flex;
+    min-height: 100vh;
+
+}
+
+#Articulo_1 .Contenedor_Texto{
+    flex: 1;
+    padding: 60px;
+    background-color: #1f2240;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#Articulo_1 img{
+    flex: 1;
+    width: 60%;
+    height: 100vh;
+}
+
+.Contenedor_Texto{
+    padding: 122px;
+    max-width: 600px;
+    background-color: #1b1b3a;
+    color: white;
+}
+
+.Titulo{
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.descripcion{
+    line-height: 1.6;
+    text-align:justify;
+}
+
+
+.Carrusel {
+    width: 1280px;
+    height: auto;
+    margin: 50px auto 0;
+    overflow: hidden;
+}
+
+.Carrusel ul{
+    display: flex;
+    padding: 0;
+    width: 400%;
+    animation: slide 20s infinite alternate ease-in-out;
+}
+
+.Carrusel li{
+    width: 100%;
+    list-style:  none;
+
+}
+
+.Carrusel img{
+    width: 100%;
+    height: auto;
+}
+
+
+@keyframes slide{
+    0% {margin-left: 0;}
+    20% {margin-left: 0;}
+
+    25% {margin-left: -100%;}
+    45% {margin-left: -100%;}
+
+    50% {margin-left: -200%;}
+    70% {margin-left: -200%;}
+
+    75% {margin-left: -300%;}
+    100% {margin-left: -300%;}
+}
+
+
+.Productos {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.Productos .Titulo{
+    text-align: center;
+    margin-bottom: 30px;
+    Color: white;
+}
+
+.Contenedores_Mangas {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+.Bloques {
+    background: #1b1b3a;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4)
+
+}
+
+.Bloques:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+.Bloques p {
+    color: white;
+}
+
+.Vestuario {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.Vestuario .Titulo{
+    text-align: center;
+    margin-bottom: 30px;
+    Color: white;
+}
+
+.Contenedores_Camisas {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+.Vestuario .Bloques img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.Figuras {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.Figuras .Titulo{
+    text-align: center;
+    margin-bottom: 30px;
+    Color: white;
+}
+
+.Contenedores_Figuras {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+.Figuras .Bloques img {
+    width: 45%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.Boton_Compras{
+
+    background: #00c9ff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.Boton_Compras:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00c9ff;
+}
+
+
+.Cosas{
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background-color: #1f2240;
+    color: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.Cosas .Contenedor_Extra{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    min-height: 100%;
+}
+
+.Cosas .Info_Extra{
+    flex: 50%;
+    text-align: justify;
+}
+
+.Cosas .Info_Extra p{
+    text-align: justify;
+}
+
+.Cosas .Info_Extra ul{
+    text-align: justify;
+}
+
+.Cosas .Imagen_Mix{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.Cosas .Imagen_Mix img{
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+
+.Boton_Informativo{
+
+    background: #00c9ff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+.Boton_Informativo:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00c9ff;
+}
+
+
+
+
+
+
+
+
+footer{
+text-align: center;
+width: 100%;
+background-color: beige;
+
+}
+
+footer h3{
+    font-size: 25px;
+    padding: 10px 0;
+}
+
+footer p{
+    padding: 3px 0;
+    font-size: 14px;
+
+}
+
+footer .Seccion_1{
+    padding: 10px 0;
+    background-color: #004274;
+    color: white;
+
+
+}
+
+footer .Seccion_1 a{
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+footer .Seccion_2{
+    background-color: #00335b;
+    padding: 10px 0;
+    color: white;
+
+}
+
+footer .Redes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+;
+}
+
+footer .Iconos{
+    display: flex;
+    gap: 15px;
+}
+
+@media (min-width: 800px) {
+    footer .Seccion_1{
+        display: flex;
+
+    }
+
+    footer .Seccion_1 div{
+        flex-grow: 1;
+    }
+
+
+
+}
+
+footer .Redes img{
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    margin: 5px;
+    transition: transform 0.3s ease;
+}
+
+footer .Redes img:hover{
+    transform: scale(1.2);
+}
+
+
